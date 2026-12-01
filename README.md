@@ -12,6 +12,10 @@ We have introduced new modularized SDKs in version 3.0.0, each designed to offer
 | WebexConnectPush | The push module enables your application to receive and handle push notifications. It abstracts the underlying push notification service, providing customized support for notification management. |
 | WebexConnectInAppMessaging | The inappmessaging module offers both one-way and two-way messaging capabilities for your app. |
 
+### Source build compatibility
+
+The current SDK source project uses iOS 15.0 as its minimum deployment target so that its frameworks and test targets can build with Xcode 27. This does not change already-published SDK artifacts. A release built from this source must update its package metadata, integration guide, and release notes to state the new minimum before publication.
+
 ## v2.x.x Legacy Core SDK Flavours
 
 We continue to support the old SDKs alongside the new modularized versions.

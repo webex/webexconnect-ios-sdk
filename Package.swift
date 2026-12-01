@@ -26,23 +26,23 @@ let package = Package(
   targets: [
       .binaryTarget(
           name: "WebexConnectCore",
-          url: "https://github.com/webex/webexconnect-ios-sdk/releases/download/3.1.1-beta/WebexConnectCore.zip",
-          checksum: "292dd0de1886ff327a5843613d7f77170775c900ed28c87e895fda28aa6d9bbf"
+          url: "https://github.com/webex/webexconnect-ios-sdk/releases/download/3.1.1/WebexConnectCore.zip",
+          checksum: "1ab0b97b880e5b335f8321a34e92ed5a93d49a29d3436a9b12718f3633d04e72"
       ),
       .binaryTarget(
           name: "WebexConnectPush",
-          url: "https://github.com/webex/webexconnect-ios-sdk/releases/download/3.1.1-beta/WebexConnectPush.zip",
-          checksum: "5d450fc9bd509841d017ebb8607fff8e62d797f312a019dbab8f03cd412fc841"
+          url: "https://github.com/webex/webexconnect-ios-sdk/releases/download/3.1.1/WebexConnectPush.zip",
+          checksum: "a652f95ce45d2cab22b0210353239f339b6f582190deb485e23934dc64e4a64c"
       ),
     .binaryTarget(
           name: "WebexConnectInAppMessaging",
-          url: "https://github.com/webex/webexconnect-ios-sdk/releases/download/3.1.1-beta/WebexConnectInAppMessaging.zip",
-          checksum: "74a9b7609a01a899dd0b95509497242042999b849f52232dbdf79ae73f580a94"
+          url: "https://github.com/webex/webexconnect-ios-sdk/releases/download/3.1.1/WebexConnectInAppMessaging.zip",
+          checksum: "f6f2fae3fe1b0afbafc293a155c17b7f6194234d11307d31057dc55c140110c8"
       ),
       .binaryTarget(
           name: "WebexConnectNotificationServiceExtension",
-          url: "https://github.com/webex/webexconnect-ios-sdk/releases/download/3.1.1-beta/WebexConnectNotificationServiceExtension.zip",
-          checksum: "1f6a293b8ac47a73a19b1328f215a9e4c686017084cb7c2cae43614f4d7a54eb"
+          url: "https://github.com/webex/webexconnect-ios-sdk/releases/download/3.1.1/WebexConnectNotificationServiceExtension.zip",
+          checksum: "4555bed17792b8f8982f60f81f871d902f71f813cd9fb97a658596ac22e8c169"
       ),
       .target(
             name: "WebexConnectCoreWrapper",
